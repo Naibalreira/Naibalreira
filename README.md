@@ -12,6 +12,11 @@ HTML5 · CSS3 (BEM, Flexbox, Grid, design responsivo) · JavaScript · Figma · 
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [Around The U.S.](https://naibalreira.github.io/web_project_around_pt/) | Página interativa: edição de perfil, cartões com curtir e excluir, pop-ups e validação de formulários | HTML, CSS (BEM), JavaScript |
-| [Biblioteca Triple Peaks](https://naibalreira.github.io/sprint-3/) | Landing page construída a partir de um layout no Figma | HTML, CSS, Flexbox |
-| [Cheirosa](https://naibalreira.github.io/cheirosa/) | Landing page de uma perfumaria fictícia, meu primeiro projeto | HTML, CSS |
+| [Cheirosa · Perfumaria](https://naibalreira.github.io/cheirosa/) | Loja de perfumes responsiva com vitrine, sacola, favoritos e newsletter | HTML, CSS (BEM, Grid), JavaScript |
+| [Around The U.S.](https://naibalreira.github.io/around-the-us/) | Página interativa: edição de perfil, cartões com curtir e excluir, pop-ups e validação de formulários | HTML, CSS (BEM), JavaScript |
+| [Biblioteca Triple Peaks](https://naibalreira.github.io/biblioteca-triple-peaks/) | Landing page construída a partir de um layout no Figma | HTML, CSS, Flexbox |
+| [Gerenciador de Tarefas](https://github.com/Naibalreira/gerenciador-de-tarefas-python) | Sistema de tarefas no terminal com validação de dados e salvamento em JSON | Python |
+
+### 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Naiara%20Soares-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naiara-soares-60a165330)
