@@ -1,21 +1,24 @@
 # Olá, eu sou a Naiara 👋
 
-Desenvolvedora **Front-end** em formação pela **TripleTen** e graduanda em **Inteligência Artificial** na **FIAP**, em São Paulo.
+Profissional de **operações e logística** em transição para **dados e IA**. Fiz a gestão de frotas B2B com mais de 600 veículos e hoje construo soluções com tecnologia.
 
-Venho da arquitetura e trago esse olhar de design e de resolução de problemas reais para construir interfaces bem estruturadas, fiéis ao layout e fáceis de usar.
+Graduanda em Inteligência Artificial na **FIAP** e formada em Desenvolvimento Web pela **TripleTen**.
 
 ### 🛠️ Tecnologias
 
-HTML5 · CSS3 (BEM, Flexbox, Grid, design responsivo) · JavaScript · Figma · Git/GitHub · Python
+- **Dados e IA:** Python · pandas · scikit-learn · Jupyter · SQL/MySQL · Power BI
+- **Web:** JavaScript · React · Node.js · Express · MongoDB · HTML · CSS (BEM, Grid)
+- **Nuvem e IoT:** AWS (S3, RDS, EC2) · ESP32 · PlatformIO · Wokwi
 
 ### 🚀 Projetos em destaque
 
-| Projeto | Descrição | Tecnologias |
+| Projeto | O que é | Tecnologias |
 |---|---|---|
-| [Cheirosa · Perfumaria](https://naibalreira.github.io/cheirosa/) | Loja de perfumes responsiva com vitrine, sacola, favoritos e newsletter | HTML, CSS (BEM, Grid), JavaScript |
-| [Around The U.S.](https://naibalreira.github.io/around-the-us/) | Página interativa: edição de perfil, cartões com curtir e excluir, pop-ups e validação de formulários | HTML, CSS (BEM), JavaScript |
-| [Biblioteca Triple Peaks](https://naibalreira.github.io/biblioteca-triple-peaks/) | Landing page construída a partir de um layout no Figma | HTML, CSS, Flexbox |
-| [Gerenciador de Tarefas](https://github.com/Naibalreira/gerenciador-de-tarefas-python) | Sistema de tarefas no terminal com validação de dados e salvamento em JSON | Python |
+| [Zela](https://github.com/Naibalreira/zela-gs-fiap) | Pulseira de monitoramento no pronto-socorro: banco com trigger de alertas e segurança de dados (LGPD) | MySQL, Python, SHA-256 |
+| [IA na prática – FIAP](https://github.com/Naibalreira/fiap-ia-1-semestre) | Perceptron do zero, KNN, ESP32, AWS e cyber security | Python, scikit-learn, C++ |
+| [Ao Redor dos EUA](https://github.com/Naibalreira/around-auth) | Aplicação full stack com login, rotas protegidas e API própria | React, Node.js, MongoDB, JWT |
+| [Cheirosa](https://naibalreira.github.io/cheirosa/) | Loja virtual responsiva (site no ar) | HTML, CSS, JavaScript |
+| [Rastreador de despesas](https://github.com/Naibalreira/expenses-tracker) | Orçamento por categoria com cálculos em tempo real | JavaScript, localStorage |
 
 ### 📫 Contato
 
