@@ -14,6 +14,9 @@ Graduanda em Inteligência Artificial na **FIAP** e formada em Desenvolvimento W
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
+| [NewsExplorer](https://naibalreira.github.io/news-explorer-frontend/) | Busca de notícias com área de favoritos, projeto final da TripleTen ([código](https://github.com/Naibalreira/news-explorer-frontend)) | React, Vite, React Router |
+| [Custos e Manutenção de Frota](https://naibalreira.github.io/frota-custos-manutencao/) | Análise de custos, prazos e oficinas de uma frota simulada de 600 veículos ([código](https://github.com/Naibalreira/frota-custos-manutencao)) | SQL, Python, pandas, Chart.js |
+| [Radar de Fornecedor](https://naibalreira.github.io/radar-fornecedor/) | Consulta de CNPJ com nota de risco e comparação de fornecedores ([código](https://github.com/Naibalreira/radar-fornecedor)) | React, Vite, BrasilAPI |
 | [Zela](https://github.com/Naibalreira/zela-gs-fiap) | Pulseira de monitoramento no pronto-socorro: banco com trigger de alertas e segurança de dados (LGPD) | MySQL, Python, SHA-256 |
 | [IA na prática – FIAP](https://github.com/Naibalreira/fiap-ia-1-semestre) | Perceptron do zero, KNN, ESP32, AWS e cyber security | Python, scikit-learn, C++ |
 | [Ao Redor dos EUA](https://github.com/Naibalreira/around-auth) | Aplicação full stack com login, rotas protegidas e API própria | React, Node.js, MongoDB, JWT |
